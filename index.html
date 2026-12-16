@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: bisque;
+    }
+
+    h1, h2, p {
+      text-align: center;
+    }
+
+    div {
+      text-align: center;
+      font-size: 20px;
+    }
+
+    .escondido {
+      opacity: 0;
+      animation: aparecer 0.8s ease 2s forwards;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1><i>sleshes</i></h1>
+
+  <div class="escondido">
+    <p><strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis eius sed repellendus molestiae recusandae non ducimus officiis tenetur ad? Dolores deleniti eum cupiditate illo error possimus modi, vel corporis eius!</strong></p>
+  </div>
+
+  <br>
+  <h2><i>optimos prime</i></h2>
+</body>
+</html>
